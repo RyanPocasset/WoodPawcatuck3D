@@ -1,0 +1,16 @@
+{
+ "v": 1,
+ "kit": "1.0.0",
+ "site": "woodpawcatuck3d",
+ "build": "ba50b8ce963ef3a6",
+ "created": "2026-12-15T20:47:59.613Z",
+ "partners": {
+  "010f40dcca71ea309777a2eaf6afad128a378c907c9febdcd227e9db12bf6ea6": {
+   "salt": "JTLUziLRPgWy352fi9kAlg==",
+   "iter": 600000,
+   "epk": "TNz/dwZNorC0NTMWuRO0fDxL9z+eb42saD+msLz9a0U=",
+   "iv": "+OIwMMeAJFD3b7sW",
+   "ct": "+1uk6bz4GMMs/MPyQ+NfjkmZIiCB5hVXYBjPXFhV7bpdI1S5/UvYZoB5pFrCSek7bBF/CWqRmBieAl5yjQmoaQqsejfYtjXAuU+xXluh8f3ftaBBA/vM/+UUePEwkim+dBSrCxT5Q2ZgLyNTvNizDAA="
+  }
+ }
+}

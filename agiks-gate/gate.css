@@ -1,0 +1,94 @@
+/* AGIKS Gate login page. PPLT-AGIKS · Pocasset Pokanoket Land Trust. All rights reserved. */
+:root {
+  --ag-accent: #2f5d46;
+  --ag-ink: var(--ag-accent);
+  --ag-bg: #f2f3ef;
+  --ag-card: #ffffff;
+  --ag-text: #1b201d;
+  --ag-muted: #5b645e;
+  --ag-line: #dde1da;
+  --ag-err: #a3302a;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ag-ink: color-mix(in srgb, var(--ag-accent) 45%, #ffffff);
+    --ag-bg: #111412;
+    --ag-card: #1a1e1b;
+    --ag-text: #e7ebe7;
+    --ag-muted: #a1aaa3;
+    --ag-line: #2d3430;
+    --ag-err: #ff8f86;
+  }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+  background: var(--ag-bg);
+  color: var(--ag-text);
+  font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+[hidden] { display: none !important; }
+.ag-wrap { width: 100%; max-width: 420px; }
+.ag-card {
+  background: var(--ag-card);
+  border: 1px solid var(--ag-line);
+  border-radius: 14px;
+  padding: 28px 26px 22px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .04), 0 10px 30px rgba(0, 0, 0, .06);
+}
+.ag-logo { display: block; max-height: 44px; max-width: 160px; margin-bottom: 14px; }
+.ag-org { font-size: 11.5px; letter-spacing: .07em; text-transform: uppercase; color: var(--ag-muted); }
+h1 { font-size: 22px; line-height: 1.25; margin: 6px 0 6px; font-weight: 700; }
+.ag-sub { display: flex; align-items: center; gap: 6px; margin: 0; color: var(--ag-ink); font-weight: 600; font-size: 13px; }
+.ag-desc { color: var(--ag-muted); margin: 10px 0 0; font-size: 14px; }
+.ag-panel { margin-top: 20px; }
+.ag-panel > p { margin: 0 0 6px; }
+label { display: block; font-size: 13px; font-weight: 600; margin: 14px 0 6px; }
+input[type="text"], input[type="password"] {
+  width: 100%;
+  font: inherit;
+  padding: 10px 12px;
+  border: 1px solid var(--ag-line);
+  border-radius: 9px;
+  background: transparent;
+  color: inherit;
+}
+input[type="text"]:focus, input[type="password"]:focus { outline: 2px solid var(--ag-ink); outline-offset: 1px; border-color: transparent; }
+.ag-pwrow { display: flex; gap: 8px; }
+.ag-pwrow input { flex: 1; min-width: 0; }
+.ag-check { display: flex; align-items: center; gap: 8px; font-weight: 400; font-size: 13.5px; color: var(--ag-muted); }
+.ag-check input { width: 16px; height: 16px; accent-color: var(--ag-accent); }
+.ag-btn {
+  font: inherit;
+  font-size: 14.5px;
+  cursor: pointer;
+  border-radius: 9px;
+  padding: 10px 14px;
+  text-decoration: none;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid transparent;
+}
+.ag-primary { width: 100%; margin-top: 16px; background: var(--ag-accent); border-color: var(--ag-accent); color: #fff; font-weight: 600; }
+.ag-primary[disabled] { opacity: .65; cursor: progress; }
+.ag-secondary { background: transparent; border-color: var(--ag-ink); color: var(--ag-ink); font-weight: 600; }
+.ag-ghost { background: transparent; border: 1px solid var(--ag-line); color: inherit; font: inherit; font-size: 14px; border-radius: 9px; padding: 8px 12px; cursor: pointer; }
+.ag-wide { width: 100%; margin-top: 8px; }
+.ag-btn:focus-visible, .ag-ghost:focus-visible { outline: 2px solid var(--ag-ink); outline-offset: 2px; }
+.ag-error { color: var(--ag-err); font-size: 14px; margin: 12px 0 0; }
+.ag-note { background: rgba(47, 93, 70, .1); background: color-mix(in srgb, var(--ag-accent) 12%, transparent); border-radius: 9px; padding: 10px 12px; font-size: 14px; margin: 0 0 4px; }
+.ag-muted { color: var(--ag-muted); }
+.ag-request { margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--ag-line); font-size: 14px; }
+.ag-request p { margin: 0 0 10px; }
+.ag-request a:not(.ag-btn) { color: var(--ag-ink); }
+.ag-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.ag-foot { color: var(--ag-muted); font-size: 12px; text-align: center; margin: 14px 10px 0; }
+.ag-noscript { position: fixed; inset: auto 0 0 0; margin: 0; padding: 10px; text-align: center; background: #a3302a; color: #fff; font-size: 14px; }
